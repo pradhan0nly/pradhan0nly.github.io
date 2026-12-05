@@ -39,8 +39,7 @@ html[data-theme="dark"] {
 body {
   font-family: var(--font-sans);
   letter-spacing: -0.01em;
-  background:
-    radial-gradient(1200px 700px at 8% -10%, rgba(34, 199, 109, 0.18), transparent 60%),
+  background: radial-gradient(1200px 700px at 8% -10%, rgba(34, 199, 109, 0.18), transparent 60%),
     radial-gradient(900px 500px at 90% -20%, rgba(30, 120, 80, 0.18), transparent 55%),
     linear-gradient(180deg, rgba(9, 12, 14, 0.92), rgba(9, 12, 14, 0.98)), var(--global-bg-color);
 }
@@ -63,8 +62,7 @@ body > footer {
 }
 
 html[data-theme="light"] body {
-  background:
-    radial-gradient(1000px 600px at 10% -10%, rgba(24, 150, 90, 0.12), transparent 60%),
+  background: radial-gradient(1000px 600px at 10% -10%, rgba(24, 150, 90, 0.12), transparent 60%),
     radial-gradient(900px 500px at 90% -20%, rgba(18, 90, 60, 0.1), transparent 55%),
     linear-gradient(180deg, rgba(248, 246, 242, 0.95), rgba(241, 236, 228, 0.98)), var(--global-bg-color);
 }

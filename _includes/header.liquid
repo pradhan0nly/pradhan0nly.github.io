@@ -2,9 +2,9 @@
   <!-- Nav Bar -->
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
-      {% assign data_pages = nil %}
+      {% assign data_pages = null %}
       {% if site.data.site and site.data.site.pages %}
-        {% assign data_pages = site.data.site.pages | where: "nav", true | sort: "nav_order" %}
+        {% assign data_pages = site.data.site.pages | where: 'nav', true | sort: 'nav_order' %}
       {% endif %}
       {% if page.permalink != '/' %}
         <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
@@ -47,7 +47,7 @@
       <div class="collapse navbar-collapse text-right" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
           {% if data_pages and data_pages.size > 0 %}
-            {% assign about_page = data_pages | where: "permalink", "/" | first %}
+            {% assign about_page = data_pages | where: 'permalink', '/' | first %}
             {% assign about_title = about_page.title %}
 
             <!-- About -->
@@ -188,9 +188,7 @@
             </li>
           {% endif %}
           <li class="toggle-container">
-            <button class="terminal-toggle" type="button" aria-pressed="false" title="Toggle experimental terminal">
-              terminal
-            </button>
+            <button class="terminal-toggle" type="button" aria-pressed="false" title="Toggle experimental terminal">terminal</button>
           </li>
         </ul>
       </div>
@@ -200,7 +198,9 @@
     <div class="terminal-bar">
       <div class="terminal-title"></div>
       <div class="terminal-actions">
-        <button class="terminal-toggle terminal-close" type="button" aria-pressed="false" title="Close Terminal"><i class="fa-solid fa-xmark"></i> close</button>
+        <button class="terminal-toggle terminal-close" type="button" aria-pressed="false" title="Close Terminal">
+          <i class="fa-solid fa-xmark"></i> close
+        </button>
       </div>
     </div>
     <div class="terminal-body">

@@ -62,10 +62,10 @@
 
   function boot() {
     if (!output || output.childNodes.length > 0) return;
-    writeLine("anish@site:~$ <span class=\"terminal-inline\">boot</span>");
+    writeLine('anish@site:~$ <span class="terminal-inline">boot</span>');
     writeLine("status: experimental terminal enabled");
     writeLine("modules: nav, theme");
-    writeLine("type <span class=\"terminal-inline\">help</span> for commands");
+    writeLine('type <span class="terminal-inline">help</span> for commands');
     if (input) input.focus();
   }
 
@@ -75,9 +75,17 @@
   }
 
   function listPages() {
-    var visible = pages.filter(function (p) { return p.nav; }).map(function (p) { return p.key; });
+    var visible = pages
+      .filter(function (p) {
+        return p.nav;
+      })
+      .map(function (p) {
+        return p.key;
+      });
     if (secretUnlocked) {
-      Object.keys(terminalOnly).forEach(function (key) { visible.push(key); });
+      Object.keys(terminalOnly).forEach(function (key) {
+        visible.push(key);
+      });
     }
     return visible;
   }
@@ -97,7 +105,9 @@
     var arg = parts.slice(1).join(" ").toLowerCase();
 
     if (root === "help") {
-      writeLine("commands: help, clear, ls, open <page>, go <page>, theme light|dark|system, whoami, time, echo, history, scan, decode <order>, unlock <passphrase>");
+      writeLine(
+        "commands: help, clear, ls, open <page>, go <page>, theme light|dark|system, whoami, time, echo, history, scan, decode <order>, unlock <passphrase>"
+      );
       return;
     }
     if (root === "clear") {
@@ -141,14 +151,26 @@
       }
       var order = arg.split(/[,\s]+/).filter(Boolean);
       var compact = arg.replace(/\s+/g, "");
-      var expectedCompact = puzzle.order.map(function (k) { return k[0]; }).join("");
-      var ok = (order.length === puzzle.order.length && order.every(function (v, i) { return v === puzzle.order[i]; })) ||
+      var expectedCompact = puzzle.order
+        .map(function (k) {
+          return k[0];
+        })
+        .join("");
+      var ok =
+        (order.length === puzzle.order.length &&
+          order.every(function (v, i) {
+            return v === puzzle.order[i];
+          })) ||
         (compact.length === expectedCompact.length && compact === expectedCompact);
       if (!ok) {
         writeLine("decode failed");
         return;
       }
-      var phrase = puzzle.blocks.map(function (b) { return b.value; }).join("");
+      var phrase = puzzle.blocks
+        .map(function (b) {
+          return b.value;
+        })
+        .join("");
       writeLine("decoded: " + phrase.toLowerCase());
       return;
     }
@@ -207,7 +229,9 @@
     if (secretUnlocked) {
       candidates = candidates.concat(Object.keys(terminalOnly));
     }
-    return candidates.filter(function (c) { return c.indexOf(base) === 0; });
+    return candidates.filter(function (c) {
+      return c.indexOf(base) === 0;
+    });
   }
 
   function handleTab(value) {
@@ -228,16 +252,20 @@
   function buildLinks() {
     if (!links) return;
     links.innerHTML = "";
-    pages.filter(function (p) { return p.nav; }).forEach(function (p) {
-      var btn = document.createElement("button");
-      btn.className = "terminal-btn";
-      btn.setAttribute("data-cmd", p.key);
-      btn.textContent = "[ " + p.title + " ]";
-      btn.addEventListener("click", function () {
-        runCommand(p.key);
+    pages
+      .filter(function (p) {
+        return p.nav;
+      })
+      .forEach(function (p) {
+        var btn = document.createElement("button");
+        btn.className = "terminal-btn";
+        btn.setAttribute("data-cmd", p.key);
+        btn.textContent = "[ " + p.title + " ]";
+        btn.addEventListener("click", function () {
+          runCommand(p.key);
+        });
+        links.appendChild(btn);
       });
-      links.appendChild(btn);
-    });
   }
 
   document.addEventListener("DOMContentLoaded", function () {
@@ -260,7 +288,7 @@
       input.addEventListener("keydown", function (e) {
         if (e.key === "Enter") {
           var value = input.value;
-          writeLine("<span class=\"terminal-inline\">$</span> " + value);
+          writeLine('<span class="terminal-inline">$</span> ' + value);
           history.push(value);
           historyIndex = history.length;
           runCommand(value);

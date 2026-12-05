@@ -1,9 +1,9 @@
 ---
 layout: default
 ---
-{% assign page_data = nil %}
+{% assign page_data = null %}
 {% if page.data_key and site.data.site and site.data.site.pages %}
-  {% assign page_data = site.data.site.pages | where: "key", page.data_key | first %}
+  {% assign page_data = site.data.site.pages | where: 'key', page.data_key | first %}
 {% endif %}
 {% assign page_title = page.title %}
 {% assign page_description = page.description %}
@@ -13,7 +13,7 @@ layout: default
   {% if page_data.description %}{% assign page_description = page_data.description %}{% endif %}
   {% if page_data.cv_pdf %}{% assign page_cv_pdf = page_data.cv_pdf %}{% endif %}
 {% endif %}
-{% assign cv_href = nil %}
+{% assign cv_href = null %}
 {% if page_cv_pdf %}
   {% if page_cv_pdf contains '://' %}
     {% assign cv_href = page_cv_pdf %}

@@ -22,7 +22,6 @@ $(document).ready(function () {
     }
   });
 
-
   // add toggle functionality to abstract, award and bibtex buttons
   $("a.abstract").click(function () {
     $(this).parent().parent().find(".abstract.hidden").toggleClass("open");
@@ -42,7 +41,7 @@ $(document).ready(function () {
   $("a").removeClass("waves-effect waves-light");
 
   // bootstrap-toc
-  if ($("#toc-sidebar").length && typeof Toc !== 'undefined') {
+  if ($("#toc-sidebar").length && typeof Toc !== "undefined") {
     // remove related publications years from the TOC
     $(".publications h2").each(function () {
       $(this).attr("data-toc-skip", "");
@@ -77,23 +76,21 @@ $(document).ready(function () {
   });
 
   // --- Smooth Scroll Reveal Animations ---
-  window.addEventListener('load', function () {
+  window.addEventListener("load", function () {
     // Safety fallback: If browser doesn't support IntersectionObserver, disable animations to keep content visible
-    if (!('IntersectionObserver' in window)) {
-      document.documentElement.classList.remove('js-enabled');
+    if (!("IntersectionObserver" in window)) {
+      document.documentElement.classList.remove("js-enabled");
       return;
     }
 
     // Select elements to animate
-    const sectionsToReveal = document.querySelectorAll(
-      "p, h1, h2, h3, h4, .card, .profile, .publications ol.bibliography li, .grid-item"
-    );
+    const sectionsToReveal = document.querySelectorAll("p, h1, h2, h3, h4, .card, .profile, .publications ol.bibliography li, .grid-item");
 
     // Set up the Intersection Observer
     const revealOptions = {
       root: null,
       rootMargin: "0px 0px -50px 0px", // Trigger slightly before the element hits the very bottom of viewport
-      threshold: 0.1 // Trigger when 10% of the element is visible
+      threshold: 0.1, // Trigger when 10% of the element is visible
     };
 
     const revealObserver = new IntersectionObserver(function (entries, observer) {
@@ -108,14 +105,14 @@ $(document).ready(function () {
 
     sectionsToReveal.forEach((el) => {
       // Avoid animating elements inside terminal
-      if (!el.closest('.terminal-nav')) {
+      if (!el.closest(".terminal-nav")) {
         revealObserver.observe(el);
       }
     });
 
     // Fallback: If elements are still hidden after 2 seconds (e.g., observer failed), reveal them all
     setTimeout(() => {
-      sectionsToReveal.forEach(el => el.classList.add('reveal-active'));
+      sectionsToReveal.forEach((el) => el.classList.add("reveal-active"));
     }, 2000);
   });
 });

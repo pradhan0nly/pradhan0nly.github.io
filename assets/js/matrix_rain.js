@@ -243,13 +243,17 @@
         middleDown = false;
       }
     });
-    document.addEventListener("wheel", function (e) {
-      if (!enabled || !middleDown) return;
-      e.preventDefault();
-      var delta = e.deltaY || 0;
-      var step = delta > 0 ? -0.1 : 0.1;
-      speedScale = Math.max(0.4, Math.min(2.4, speedScale + step));
-    }, { passive: false });
+    document.addEventListener(
+      "wheel",
+      function (e) {
+        if (!enabled || !middleDown) return;
+        e.preventDefault();
+        var delta = e.deltaY || 0;
+        var step = delta > 0 ? -0.1 : 0.1;
+        speedScale = Math.max(0.4, Math.min(2.4, speedScale + step));
+      },
+      { passive: false }
+    );
   });
 
   window.MatrixRain = {

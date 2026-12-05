@@ -195,9 +195,7 @@
         "startDate": "2019-08-01",
         "endDate": "2025-08-01",
         "score": "3.88/4.0",
-        "courses": [
-          "Advisor: Prof. Harpreet S. Dhillon"
-        ]
+        "courses": ["Advisor: Prof. Harpreet S. Dhillon"]
       },
       {
         "institution": "National Institute of Technology",
@@ -208,21 +206,14 @@
         "startDate": "2014-01-01",
         "endDate": "2018-01-01",
         "score": "9.6/10.0, Class Rank: 1/95",
-        "courses": [
-          "Advisor: Dr. Sanjay Dhar Roy",
-          "Final Year Project Topic: Reliable IoT Communication in LTE Environment through D2D Link"
-        ]
+        "courses": ["Advisor: Dr. Sanjay Dhar Roy", "Final Year Project Topic: Reliable IoT Communication in LTE Environment through D2D Link"]
       }
     ],
     "skills": [
       {
         "name": "Communication Protocols",
         "level": "Advanced",
-        "keywords": [
-          "Wi-Fi (IEEE 802.11ad/ay)",
-          "4G",
-          "5G"
-        ]
+        "keywords": ["Wi-Fi (IEEE 802.11ad/ay)", "4G", "5G"]
       },
       {
         "name": "Algorithms",
@@ -238,12 +229,7 @@
       {
         "name": "Programming Languages/Tools",
         "level": "Advanced",
-        "keywords": [
-          "MATLAB",
-          "LaTeX",
-          "Python",
-          "C++"
-        ]
+        "keywords": ["MATLAB", "LaTeX", "Python", "C++"]
       }
     ],
     "languages": [

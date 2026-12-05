@@ -1,9 +1,9 @@
 ---
 layout: default
 ---
-{% assign page_data = nil %}
+{% assign page_data = null %}
 {% if page.data_key and site.data.site and site.data.site.pages %}
-  {% assign page_data = site.data.site.pages | where: "key", page.data_key | first %}
+  {% assign page_data = site.data.site.pages | where: 'key', page.data_key | first %}
 {% endif %}
 {% assign page_title = page.title %}
 {% assign page_description = page.description %}

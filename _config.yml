@@ -6,7 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Anish
 middle_name:
 last_name: Pradhan
-email: pradhananish1@vt.edu
+email: apradhan@taranawireless.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 footer_text: >
@@ -211,6 +211,7 @@ exclude:
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
+  - cv/
   - Dockerfile
   - docker-compose.yml
   - docker-compose-slim.yml

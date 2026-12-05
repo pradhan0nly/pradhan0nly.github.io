@@ -11,3 +11,14 @@ assets/libs/
 node_modules/
 vendor
 pub_gifs/
+# CV PDF is built from cv/main.tex by the deploy workflow
+assets/pdf/Anish_Pradhan_CV.pdf
+cv/*.aux
+cv/*.bbl
+cv/*.blg
+cv/*.log
+cv/*.out
+cv/*.fdb_latexmk
+cv/*.fls
+cv/*.synctex.gz
+cv/main.pdf

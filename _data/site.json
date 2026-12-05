@@ -9,14 +9,14 @@
         "align": "right",
         "image": "prof_pic.jpg",
         "image_circular": true,
-        "more_info": "<p>470 Durham, 1145 Perry St.</p>\n<p>Virginia Tech</p>\n<p>Blacksburg, VA 24061</p>\n<p><a href='https://drive.google.com/file/d/1LYUf8sulb7L8hC-8sC6hcx1qY2ixUrWu/view?usp=sharing' target=\"_blank\">[Download CV]</a></p>"
+        "more_info": "<p>Tarana Wireless</p>\n<p>Milpitas, California, USA</p>\n<p><a href='/assets/pdf/Anish_Pradhan_CV.pdf' target=\"_blank\">[Download CV]</a></p>"
       },
       "news": false,
       "selected_papers": false,
       "social": true,
       "nav": true,
       "nav_order": 1,
-      "content": "I received my PhD from the Bradley Department of Electrical and Computer Engineering at Virginia Tech, under the supervision of <a href='https://www.dhillon.ece.vt.edu/' target=\"_blank\">Prof. Harpreet S. Dhillon</a>. I graduated in May 2025 and am currently a Senior Systems Engineer at Tarana Wireless.\n\nI completed my bachelor's degree in Electronics and Communication Engineering from the National Institute of Technology, Durgapur, India, in 2018, graduating as the top student in my class.\n\nMy research focuses on wireless communications, with specific interests in MIMO systems, reconfigurable intelligent surfaces, optimization theory, phased antenna arrays, beam management, and channel modeling. I am passionate about leveraging these areas to address fundamental challenges in modern wireless systems and developing innovative solutions to improve communication efficiency and reliability.\n\nI have published my work in reputable venues such as IEEE Transactions on Wireless Communications (TWC) and Nature Scientific Reports, reflecting my commitment to high-quality research and impactful contributions to the field. Most recently, I worked as a Wireless System Engineering Intern at NXP Semiconductors, where I designed reference codebooks for mmWave systems, integrated beam-training protocols into system-level simulators, and collaborated with the RF team to conduct throughput tests on a mmWave testbed."
+      "content": "I received my PhD from the Bradley Department of Electrical and Computer Engineering at Virginia Tech, under the supervision of <a href='https://www.dhillon.ece.vt.edu/' target=\"_blank\">Prof. Harpreet S. Dhillon</a>. I graduated in August 2025 and am currently a Senior Systems Engineer at Tarana Wireless.\n\nI completed my bachelor's degree in Electronics and Communication Engineering from the National Institute of Technology, Durgapur, India, in 2018, graduating as the top student in my class.\n\nMy research focuses on wireless communications, with specific interests in MIMO systems, reconfigurable intelligent surfaces, optimization theory, phased antenna arrays, beam management, and channel modeling. I am passionate about leveraging these areas to address fundamental challenges in modern wireless systems and developing innovative solutions to improve communication efficiency and reliability.\n\nI have published my work in reputable venues such as IEEE Transactions on Wireless Communications (TWC) and Nature Scientific Reports, reflecting my commitment to high-quality research and impactful contributions to the field. Before joining Tarana Wireless, I worked as a Wireless System Engineering Intern at NXP Semiconductors, where I designed reference codebooks for mmWave systems, integrated beam-training protocols into system-level simulators, and collaborated with the RF team to conduct throughput tests on a mmWave testbed."
     },
     {
       "key": "publications",
@@ -34,7 +34,7 @@
       "description": "Explore my CV for academic, research, and professional highlights.",
       "nav": true,
       "nav_order": 3,
-      "cv_pdf": "https://drive.google.com/file/d/1LYUf8sulb7L8hC-8sC6hcx1qY2ixUrWu/view?usp=sharing",
+      "cv_pdf": "Anish_Pradhan_CV.pdf",
       "toc": {
         "sidebar": "left"
       }
@@ -71,16 +71,14 @@
     "basics": {
       "name": "Anish Pradhan",
       "label": "Senior Systems Engineer",
-      "email": "pradhananish1@vt.edu",
+      "email": "apradhan@taranawireless.com",
       "phone": "+1 (540) 998-9087",
       "url": "https://www.linkedin.com/in/anish-pradhan/",
-      "summary": "Senior Systems Engineer at Tarana Wireless. Received Ph.D. in Electrical and Computer Engineering at Virginia Tech, focusing on wireless communications, reconfigurable intelligent surfaces, and optimization.",
+      "summary": "Senior Systems Engineer at Tarana Wireless. Received Ph.D. in Electrical Engineering from Virginia Tech, focusing on wireless communications, reconfigurable intelligent surfaces, and optimization.",
       "location": {
-        "address": "San Jose",
-        "postalCode": "VA 24061",
-        "city": "Blacksburg",
-        "countryCode": "US",
-        "region": "Virginia"
+        "city": "Milpitas",
+        "region": "California",
+        "countryCode": "US"
       },
       "profiles": [
         {
@@ -100,57 +98,90 @@
         "name": "Tarana Wireless",
         "position": "Senior Systems Engineer",
         "url": "https://www.taranawireless.com/",
+        "location": "Milpitas, California",
         "startDate": "2025-08-01",
         "endDate": "Present",
-        "summary": "Senior Systems Engineer.",
-        "highlights": []
+        "summary": "Network Simulator for Tarana Systems",
+        "highlights": [
+          "Developed a greedy interference coordination algorithm for the unlicensed spectrum.",
+          "Implemented a realistic MAC-layer scheduler in the simulator."
+        ]
       },
       {
         "name": "NXP Semiconductors",
         "position": "Wireless System Engineering Intern",
         "url": "https://www.nxp.com/",
+        "location": "San Jose, California",
         "startDate": "2024-05-01",
         "endDate": "2024-08-01",
-        "summary": "Designed, integrated, and validated beam management protocols for next-generation mmWave Wi-Fi systems.",
+        "summary": "Beam Management in mmWave Systems (802.11ad)",
         "highlights": [
-          "Designed and evaluated a reference codebook featuring 3D sector beams for optimized coverage.",
-          "Integrated an advanced beam-training protocol into a realistic mmWave system-level simulator.",
-          "Collaborated cross-functionally with the RF hardware team to conduct live throughput tests on a mmWave testbed."
+          "Designed a reference codebook with 3D sector beams and compared different codebooks in terms of reach, coverage, sensitivity and robustness.",
+          "Integrated beam-training protocol into the mmWave Wi-Fi simulator.",
+          "Collaborated with the RF team to perform throughput tests on the mmWave testbed."
         ]
       },
       {
         "name": "Virginia Tech",
         "position": "Graduate Research Assistant",
         "url": "https://wireless.vt.edu/",
-        "startDate": "2019-08-01",
+        "location": "Blacksburg, Virginia",
+        "startDate": "2024-01-01",
         "endDate": "2025-08-01",
-        "summary": "Spearheaded research initiatives focusing on Reconfigurable Intelligent Surfaces (RIS), Open RAN (O-RAN), and advanced channel modeling techniques.",
+        "summary": "Open Radio Access Network (O-RAN), funded by National Telecommunications and Information Administration (NTIA)",
         "highlights": [
-          "Developed a comprehensive RIS-assisted Terahertz (THz) communication framework to enhance signal reliability.",
-          "Formulated optimization strategies for RIS networks to ensure coexistence with minimal channel state information.",
-          "Established end-to-end workflows for O-RAN Key Performance Indicator (KPI) extraction and analysis."
+          "Investigated various statistical methods to interpret the data from the O-RAN testbed.",
+          "Established workflows to obtain service-specific KPIs such as video streaming."
+        ]
+      },
+      {
+        "name": "Virginia Tech",
+        "position": "Graduate Research Assistant",
+        "url": "https://wireless.vt.edu/",
+        "location": "Blacksburg, Virginia",
+        "startDate": "2019-08-03",
+        "endDate": "2025-08-01",
+        "summary": "Reconfigurable Intelligent Surface-aided (RIS) Systems, funded by National Science Foundation (NSF)",
+        "highlights": [
+          "Developed a framework optimizing RIS-assisted THz communication for maximum throughput, incorporating a THz channel model that considers scattering and noise in re-radiated signals.",
+          "Developed a novel probabilistic optimization technique for discrete RIS optimization and maximized SINR, overhead-aware rate and energy efficiency (EE) as case studies.",
+          "Optimized real-world RISs to enable coexistence with minimal information."
+        ]
+      },
+      {
+        "name": "Virginia Tech",
+        "position": "Graduate Research Assistant",
+        "url": "https://wireless.vt.edu/",
+        "location": "Blacksburg, Virginia",
+        "startDate": "2019-08-02",
+        "endDate": "2022-08-01",
+        "summary": "Channel Modeling",
+        "highlights": [
+          "Developed an LoS THz channel model considering radiation trapping effects.",
+          "Developed a geometry-based stochastic channel model (GSCM) with dual visibility regions that can capture more complicated GSCMs and used stochastic geometry to derive propagation characteristics."
         ]
       },
       {
         "name": "Virginia Tech",
         "position": "Graduate Teaching Assistant",
         "url": "https://ece.vt.edu/",
+        "location": "Blacksburg, Virginia",
         "startDate": "2019-08-01",
-        "endDate": "2020-05-01",
-        "summary": "Assisted in teaching and grading for undergraduate courses in Electrical and Computer Engineering.",
-        "highlights": [
-          "Conducted lab sessions, managed grading, and provided student guidance during office hours."
-        ]
+        "endDate": "2022-12-01",
+        "summary": "Stochastic Signals and Systems (Fall 2021, 2022), Signals and Systems (Spring 2020), and Electronics (Fall 2019)",
+        "highlights": []
       },
       {
-        "name": "IIIT-Delhi",
+        "name": "Indraprastha Institute of Information Technology Delhi (IIIT-D)",
         "position": "Research Intern",
         "url": "https://www.iiitd.ac.in/",
+        "location": "Delhi, India",
         "startDate": "2018-05-01",
         "endDate": "2018-10-01",
-        "summary": "Researched MU-MIMO OFDM systems with non-ideal power amplifiers and phase noise.",
+        "summary": "MIMO Communication in Presence of Non-ideal Amplifiers",
         "highlights": [
-          "Investigated the behavior of MU-MIMO systems under non-ideal hardware conditions."
+          "Simulated MU-MIMO OFDM systems with non-ideal power amplifiers and phase noise.",
+          "Studied basics of USRP Rio and LTE application framework."
         ]
       }
     ],
@@ -159,21 +190,28 @@
         "institution": "Virginia Tech",
         "location": "Blacksburg, Virginia",
         "url": "https://www.vt.edu/",
-        "area": "Electrical and Computer Engineering",
-        "studyType": "Direct Ph.D. (M.S. Obtained)",
+        "area": "Electrical Engineering",
+        "studyType": "MS and Direct Ph.D.",
         "startDate": "2019-08-01",
-        "endDate": "2025-05-01",
-        "score": "3.88"
+        "endDate": "2025-08-01",
+        "score": "3.88/4.0",
+        "courses": [
+          "Advisor: Prof. Harpreet S. Dhillon"
+        ]
       },
       {
         "institution": "National Institute of Technology",
         "location": "Durgapur, India",
         "url": "https://nitdgp.ac.in/",
         "area": "Electronics and Communication Engineering",
-        "studyType": "B.Tech.",
+        "studyType": "B. Tech.",
         "startDate": "2014-01-01",
         "endDate": "2018-01-01",
-        "score": "9.6"
+        "score": "9.6/10.0, Class Rank: 1/95",
+        "courses": [
+          "Advisor: Dr. Sanjay Dhar Roy",
+          "Final Year Project Topic: Reliable IoT Communication in LTE Environment through D2D Link"
+        ]
       }
     ],
     "skills": [
@@ -187,11 +225,22 @@
         ]
       },
       {
+        "name": "Algorithms",
+        "level": "Advanced",
+        "keywords": [
+          "Transmitter/Receiver structures for MIMO and OFDM/single carrier wireless systems",
+          "Gradient descent",
+          "Backpropagation",
+          "Artificial neural networks",
+          "Estimation theory"
+        ]
+      },
+      {
         "name": "Programming Languages/Tools",
         "level": "Advanced",
         "keywords": [
           "MATLAB",
-          "LATEX",
+          "LaTeX",
           "Python",
           "C++"
         ]
@@ -214,14 +263,41 @@
     "interests": [
       {
         "keywords": [
-          "Multi-cell Multi-user MIMO",
-          "Interference Cancellation",
-          "Reconfigurable Intelligent Surfaces",
-          "Phased Antenna Array",
-          "Beam Management",
+          "Wireless communications",
+          "Reconfigurable intelligent surfaces",
           "Optimization",
+          "Phased Antenna Array",
+          "Beam management",
           "Probability",
-          "Channel Modeling"
+          "THz",
+          "AR/VR",
+          "4G LTE/LTE-A",
+          "5G NR",
+          "6G",
+          "Machine learning"
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "title": "VT ECE Bill and LaRue Blackwell Graduate Research Award",
+        "date": "2024",
+        "awarder": "Virginia Tech, Bradley Department of Electrical and Computer Engineering"
+      }
+    ],
+    "volunteer": [
+      {
+        "organization": "Wireless@VT, ECE",
+        "position": "Member, Student Leadership Committee",
+        "url": "https://wireless.vt.edu/"
+      },
+      {
+        "organization": "IEEE journals and conferences",
+        "position": "Peer Reviewer",
+        "summary": "23 reviews, 2020-2026",
+        "highlights": [
+          "Journals (10 reviews): IEEE Transactions on Wireless Communications, IEEE Transactions on Green Communications and Networking, IEEE Wireless Communications Letters, and IEEE Transactions on Vehicular Technology.",
+          "Conferences (13 reviews): IEEE GLOBECOM, IEEE ICC, IEEE INFOCOM, IEEE MILCOM, and IEEE 5G World Forum."
         ]
       }
     ]

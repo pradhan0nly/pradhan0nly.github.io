@@ -12,6 +12,10 @@ on:
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
+      - "cv/**"
+      - "_bibliography/**"
+      - "_data/**"
+      - "_sass/**"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/broken-links.yml"
       - "!.github/workflows/deploy-docker-tag.yml"
@@ -36,6 +40,10 @@ on:
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
+      - "cv/**"
+      - "_bibliography/**"
+      - "_data/**"
+      - "_sass/**"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/broken-links.yml"
       - "!.github/workflows/deploy-docker-tag.yml"
@@ -73,6 +81,13 @@ jobs:
           valueFile: "_config.yml"
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
+      - name: Build CV PDF 📄
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: cv
+          root_file: main.tex
+      - name: Copy CV PDF into site assets
+        run: cp cv/main.pdf assets/pdf/Anish_Pradhan_CV.pdf
       - name: Install and Build 🔧
         run: |
           pip3 install --upgrade jupyter

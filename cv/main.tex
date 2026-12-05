@@ -1,0 +1,245 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Curriculum Vitae
+% auth: Anish Pradhan
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[10pt]{article}
+
+\usepackage{amsthm,amssymb,graphicx,multirow,amsmath,color,amsfonts}%,ulem}
+\usepackage[latin1]{inputenc}
+%\usepackage{balance}
+\usepackage[makeroom]{cancel}
+\usepackage[margin=0.6in,top=0.5in,bottom=0.5in]{geometry}
+\usepackage{enumerate}
+\usepackage{hyperref}
+\hypersetup{pdfborder={0 0 0}} % no link boxes; links are already shown in blue
+\usepackage{needspace} % keep section headings with their content
+\usepackage{fancyhdr}
+\usepackage[numbers]{natbib}
+\usepackage{bibentry}
+\usepackage[american]{babel}
+\usepackage{csquotes}
+\usepackage{enumitem}
+\usepackage{etaremune}
+%\usepackage[redeflists]{IEEEtrantools}
+
+%\usepackage[backend=bibtex,style=ieee]{biblatex}
+ 
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+
+%\lfoot{Last updated: \today}
+%\rfoot{Curriculum Vitae, Anish Pradhan, \thepage}
+
+\setlist{nolistsep,topsep=0pt,parsep=0pt,partopsep=0pt}
+\setlist{nosep,after=\vspace{0.05in}}
+%\setlist{noitemsep}
+    
+\setlength\parindent{48pt}
+\renewcommand\refname{Publications}
+
+%\addbibresource{publications.bib} 
+%
+%\DeclareBibliographyCategory{journals}
+%\DeclareBibliographyCategory{conferences}
+
+\begin{document}
+
+\title{Resume}			% document title
+\author{Anish Pradhan}	% document author
+\date{today}	% document date
+
+%\bstctlcite{IEEEexample:BSTcontrol}
+	\nobibliography{publications}
+\bibliographystyle{IEEEtran2}
+
+\noindent{\LARGE \textbf{Anish Pradhan}}\\
+Senior Systems Engineer\\
+\textcolor{blue}{\href{https://taranawireless.com/}{Tarana Wireless}}\\ Milpitas, California, USA
+\vspace{4pt}
+
+\hrule
+\vspace{8pt}
+
+\noindent \textsc{Contact Information}  \hfill +1 (540) 998-9087 
+
+\hangindent=48pt 630 Alder Drive, \hfill \hfill \href{mailto:apradhan@taranawireless.com}{\color{blue} apradhan@taranawireless.com}\\
+Milpitas, California, \hfill \href{https://www.linkedin.com/in/anish-pradhan/}{\color{blue}Linkedin}\\
+USA \hfill  \href{https://scholar.google.com/citations?user=i9w1eBAAAAAJ&hl=en}{\color{blue} Google Scholar} \\
+
+\vspace{-12pt}
+\needspace{3\baselineskip}
+\noindent  \textsc{Research Interests}
+
+\hangindent=48pt Wireless communications; Reconfigurable intelligent surfaces; Optimization; Phased Antenna Array; Beam management; Probability; THz; AR/VR; 4G LTE/LTE-A; 5G NR; 6G; Machine learning.\\
+
+\vspace{-12pt}
+
+\needspace{3\baselineskip}
+\noindent  \textsc{Education}
+
+\hangindent=48pt \textbf{Virginia Tech}, Blacksburg, Virginia. \hfill \textbf{Aug. 2019 - Aug. 2025}\\
+MS (obtained) and Direct Ph.D. (obtained) in Electrical Engineering (GPA 3.88/4.0)
+\begin{itemize}[leftmargin=60pt]
+\item[-] Advisor: Prof. Harpreet S. Dhillon
+%\item Dissertation Topic: Ambient Backscatter Communication Systems: Design, Signal Detection and Bit Error Rate Analysis
+\end{itemize}
+
+\hangindent=48pt \textbf{National Institute of Technology}, Durgapur, India. \hfill  \textbf{2014 - 2018} \\
+B. Tech. in Electronics and Communication Engineering (GPA 9.6/10.0, Class Rank: 1/95)
+\begin{itemize}[leftmargin=60pt]
+\item[-] Advisor: Dr. Sanjay Dhar Roy
+\item[-] Final Year Project Topic: Reliable IoT Communication in LTE Environment through D2D Link %(resulted in the publication \cite[C]{pradhan2018implementation}) 
+\\
+\end{itemize}
+
+\vspace{-12pt}
+
+\needspace{3\baselineskip}
+\noindent  \textsc{Work Experience}
+
+\hangindent=48pt \textbf{Tarana Wireless}, Milpitas, California.  \\
+ \hangindent=48pt \textit{Senior Systems Engineer}
+\begin{itemize}[leftmargin=50pt]
+\item[-] \textbf{Network Simulator for Tarana Systems \hfill Aug. 2025 - Present}
+\begin{itemize}
+\item[*] Developed a greedy interference coordination algorithm for the unlicensed spectrum.
+\item[*] Implemented a realistic MAC-layer scheduler in the simulator.
+\end{itemize}
+\end{itemize}
+
+\hangindent=48pt \textbf{NXP Semiconductors}, San Jose, California.  \\
+ \hangindent=48pt \textit{Wireless System Engineering Intern}
+\begin{itemize}[leftmargin=50pt]
+\item[-] \textbf{Beam Management in mmWave Systems (802.11ad)  \hfill May 2024 - Aug. 2024} 
+\begin{itemize}
+\item[*] Designed a reference codebook with 3D sector beams and compared different codebooks
+in terms of reach, coverage, sensitivity and robustness.
+\item[*] Integrated beam-training protocol into the mmWave Wi-Fi simulator.
+\item[*] Collaborated with the RF team to perform throughput tests on the mmWave testbed.
+\end{itemize}
+\end{itemize}
+
+
+\hangindent=48pt \textbf{Virginia Tech}, Blacksburg, Virginia.  \\
+ \hangindent=48pt \textit{Graduate Research Assistant}
+\begin{itemize}[leftmargin=50pt]
+\item[-] \textbf{Reconfigurable Intelligent Surface-aided (RIS) Systems \hfill Aug. 2019 - Aug. 2025} \\
+\textit{Funded by National Science Foundation (NSF)}
+\begin{itemize}
+\item[*] Developed a framework optimizing RIS-assisted THz communication for maximum throughput, incorporating a THz channel model that considers scattering and noise in re-radiated signals.
+\item[*] Developed a novel probabilistic optimization technique for discrete RIS optimization and maximized SINR, overhead-aware rate and energy efficiency (EE) as case studies.
+\item[*] Optimized real-world RISs to enable coexistence with minimal information.
+\end{itemize}
+\item[-] \textbf{Open Radio Access Network (O-RAN) \hfill Jan. 2024 - Aug. 2025} \\
+\textit{Funded by National Telecommunications and Information Administration (NTIA)}
+\begin{itemize}
+\item[*] Investigated various statistical methods to interpret the data from the O-RAN testbed.
+\item[*] Established workflows to obtain service-specific KPIs such as video streaming.
+\end{itemize}
+\item[-] \textbf{Channel Modeling \hfill Aug. 2019 - Aug. 2022} 
+\begin{itemize}
+\item[*] Developed an LoS THz channel model considering radiation trapping effects.
+\item[*] Developed a geometry-based stochastic channel model (GSCM) with dual visibility regions that can capture more complicated GSCMs and used stochastic geometry to derive propagation characteristics.
+\end{itemize}
+\end{itemize}
+
+\hangindent=48pt \textbf{Indraprastha Institute of Information Technology Delhi (IIIT-D)}, Delhi, India. \\
+\hangindent=48pt \textit{Research Intern}
+\begin{itemize}[leftmargin=50pt]
+\item[-] \textbf{MIMO Communication in Presence of Non-ideal Amplifiers \hfill May 2018 - Oct. 2018}
+\begin{itemize}
+\item[*] Simulated MU-MIMO OFDM systems with non-ideal power amplifiers and phase noise.
+\item[*] Studied basics of USRP Rio and LTE application framework.
+\end{itemize}
+\end{itemize}
+\needspace{6\baselineskip}
+\noindent  \textsc{Relevant Publications}
+
+
+\hangindent=48pt \textbf{Journals}
+     
+     \renewcommand*{\labelenumi}{[J\theenumi]}              
+\begin{etaremune}[topsep=0pt,itemsep=0pt,partopsep=0pt,parsep=0pt,leftmargin=60pt]
+\item \bibentry{pradhan2026physically}
+\item \bibentry{zhao2026structured}
+\item \bibentry{pradhan2025mutual}
+\item \bibentry{angularInterference}
+    \item \bibentry{pradhan2023probabilistic}
+     \item \bibentry{pradhan2023novel}
+    \item \bibentry{pradhan2023robust}
+    \item \bibentry{aggarwal2020downlink}
+	\item \bibentry{basu2019radial}
+\end{etaremune}
+\vspace{8pt}
+
+\hangindent=48pt \textbf{Conference Proceedings}
+
+
+\renewcommand*{\labelenumi}{[C\theenumi]}  
+\begin{etaremune}[topsep=0pt,itemsep=0pt,partopsep=0pt,parsep=0pt,leftmargin=60pt]
+\item \bibentry{zirak2026fullwave}
+\item \bibentry{pradhanPhyRIS}
+\item \bibentry{pradhan2023novel2}
+\item \bibentry{pradhan2023stochastic}
+\item \bibentry{emenonye2023otfs}
+\item \bibentry{pradhan2021intelligent}
+\item \bibentry{pradhan2018implementation}
+
+\end{etaremune}
+\needspace{6\baselineskip}
+\noindent  \textsc{Professional Service} \hfill \textbf{23 peer reviews, 2020 - 2026}
+
+\begin{itemize}[leftmargin=60pt]
+\item[-] \textbf{Journals (10 reviews):} IEEE Trans. on Wireless Commun., IEEE Trans. on Green Commun. and Netw., IEEE Wireless Commun. Lett., and IEEE Trans. on Veh. Technol.
+\item[-] \textbf{Conferences (13 reviews):} IEEE GLOBECOM, IEEE ICC, IEEE INFOCOM, IEEE MILCOM, and IEEE 5G World Forum.
+\item[-] Member of the Student Leadership Committee of Wireless@VT, ECE.
+\end{itemize}
+
+\needspace{3\baselineskip}
+\noindent  \textsc{Skills}
+
+\begin{itemize}[leftmargin=60pt]
+\item[-] Communication Protocols: Wi-Fi (IEEE 802.11ad/ay), 4G, 5G.
+\item[-] Algorithms: Transmitter/Receiver structures for MIMO and OFDM/single carrier wireless systems; gradient descent, backpropagation, artificial neural networks, and estimation theory.
+\item[-] Programming Languages/Tools: MATLAB, \LaTeX, Python, C{}\verb!++!.
+\end{itemize}
+\needspace{3\baselineskip}
+\noindent  \textsc{Teaching Experience}
+\begin{itemize}[leftmargin=60pt]
+\item[-] \textbf{Graduate Teaching Assistant (GTA)} for Stochastic Signals and Systems (Fall 2021, 2022), Signals and Systems (Spring 2020), and Electronics (Fall 2019).
+\end{itemize}
+
+\needspace{3\baselineskip}
+\noindent  \textsc{Awards}
+\begin{itemize}[leftmargin=60pt]
+\item[-] VT ECE Bill and LaRue Blackwell Graduate Research Award (2024).
+\end{itemize}
+%\noindent  \textsc{Graduate Coursework}
+
+%\hangindent=48pt Multi-channel communications, Stochastic signals and systems, Optimization theory, 5G-Advanced O-RAN and 6G, Large array analysis and design, Machine learning in communication, and Statistical inference.
+
+%\noindent  \textsc{Select Graduate Course Projects}
+
+%\hangindent=48pt \textbf{Application of Machine Learning to Communications \hfill  Fall 2019}
+%\begin{itemize}[leftmargin=60pt]
+%\item[-] Developed deep-learning models for direction of arrival (DoA) estimation and designed reinforcement learning solutions for spectrum sharing between primary and secondary users.
+%\end{itemize}
+
+%\hangindent=48pt \textbf{Multichannel Communications \hfill Fall 2020}
+%\begin{itemize}[leftmargin=60pt]
+%\item[-] Implemented Single-User MIMO (SU-MIMO) receivers and analyzed multiplexing and antenna diversity techniques, performing orthogonal frequency division multiplexing (OFDM) channel estimation and simulating end-to-end communication with synchronization, and bit-loading.
+
+%\end{itemize}
+
+%\noindent  \textsc{Awards}
+%
+
+%\begin{tabular}[leftmargin=36pt]{lll}
+%    Harpreet S. Dhillon & Associate Professor, Virginia Tech & \href{mailto:hdhillon@vt.edu}{\color{blue} hdhillon@vt.edu}\\
+%    Abhishek Roy & Senior Technical Manager, MediaTek USA Inc. & \href{mailto:abhishek.roy@mediatek.com}{\color{blue} abhishek.roy@mediatek.com}
+%\end{tabular}
+
+
+\end{document}

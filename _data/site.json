@@ -16,7 +16,7 @@
       "social": true,
       "nav": true,
       "nav_order": 1,
-      "content": "I received my PhD from the Bradley Department of Electrical and Computer Engineering at Virginia Tech, under the supervision of <a href='https://www.dhillon.ece.vt.edu/' target=\"_blank\">Prof. Harpreet S. Dhillon</a>. I graduated in August 2025 and am currently a Senior Systems Engineer at Tarana Wireless.\n\nI completed my bachelor's degree in Electronics and Communication Engineering from the National Institute of Technology, Durgapur, India, in 2018, graduating as the top student in my class.\n\nMy research focuses on wireless communications, with specific interests in MIMO systems, reconfigurable intelligent surfaces, optimization theory, phased antenna arrays, beam management, and channel modeling. I am passionate about leveraging these areas to address fundamental challenges in modern wireless systems and developing innovative solutions to improve communication efficiency and reliability.\n\nI have published my work in reputable venues such as IEEE Transactions on Wireless Communications (TWC) and Nature Scientific Reports, reflecting my commitment to high-quality research and impactful contributions to the field. Before joining Tarana Wireless, I worked as a Wireless System Engineering Intern at NXP Semiconductors, where I designed reference codebooks for mmWave systems, integrated beam-training protocols into system-level simulators, and collaborated with the RF team to conduct throughput tests on a mmWave testbed."
+      "content": "I received my PhD from the Bradley Department of Electrical and Computer Engineering at Virginia Tech, under the supervision of <a href='https://www.dhillon.ece.vt.edu/' target=\"_blank\">Prof. Harpreet S. Dhillon</a>. I graduated in August 2025 and am currently a Senior Systems Engineer at Tarana Wireless.\n\nI completed my bachelor's degree in Electronics and Communication Engineering from the National Institute of Technology, Durgapur, India, in 2018, graduating as the top student in my class.\n\nMy research focuses on wireless communications, with specific interests in reconfigurable intelligent surface (RIS) optimization, MIMO, beamforming, and beam management, THz/mmWave channel modeling, and O-RAN. I am passionate about leveraging these areas to address fundamental challenges in modern wireless systems and developing innovative solutions to improve communication efficiency and reliability.\n\nI have published my work in reputable venues such as IEEE Transactions on Wireless Communications (TWC) and Nature Scientific Reports, reflecting my commitment to high-quality research and impactful contributions to the field. Before joining Tarana Wireless, I worked as a Wireless System Engineering Intern at NXP Semiconductors, where I designed reference codebooks for mmWave systems, integrated beam-training protocols into system-level simulators, and collaborated with the RF team to conduct throughput tests on a mmWave testbed."
     },
     {
       "key": "publications",
@@ -101,10 +101,12 @@
         "location": "Milpitas, California",
         "startDate": "2025-08-01",
         "endDate": "Present",
-        "summary": "Network Simulator for Tarana Systems",
+        "summary": "Research and Development for Next-Generation Fixed Wireless Access",
         "highlights": [
-          "Developed a greedy interference coordination algorithm for the unlicensed spectrum.",
-          "Implemented a realistic MAC-layer scheduler in the simulator."
+          "Research, develop, and validate new simulation models and algorithms for Tarana's ngFWA product line.",
+          "Designed a greedy interference coordination algorithm for the unlicensed spectrum and contributed to its end-to-end implementation; filed a patent application through Tarana on this work.",
+          "Developed statistical abstractions of a realistic MAC-layer scheduler for the link-level simulator.",
+          "Developed localization algorithms."
         ]
       },
       {
@@ -248,20 +250,7 @@
     ],
     "interests": [
       {
-        "keywords": [
-          "Wireless communications",
-          "Reconfigurable intelligent surfaces",
-          "Optimization",
-          "Phased Antenna Array",
-          "Beam management",
-          "Probability",
-          "THz",
-          "AR/VR",
-          "4G LTE/LTE-A",
-          "5G NR",
-          "6G",
-          "Machine learning"
-        ]
+        "keywords": ["RIS optimization", "MIMO, beamforming, and beam management", "THz/mmWave channel modeling", "O-RAN"]
       }
     ],
     "awards": [
